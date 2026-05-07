@@ -1,5 +1,7 @@
 def add(a, b):
-    return a + b
+    result = a + b
+    print(f"adding {a} + {b} = {result}")
+    return result
 
 
 def multiply(a, b):
